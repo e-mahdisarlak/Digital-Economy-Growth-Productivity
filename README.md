@@ -19,7 +19,7 @@ This project presents key concepts, theoretical foundations, and empirical persp
 - JavaScript
 
 ## Live Presentation
-[View Presentation]([https://e-mahdisarlak.github.io/Digital-Economy-Growth-Productivity/])
+https://e-mahdisarlak.github.io/Digital-Economy-Growth-Productivity/
 ---
 
 **Academic Project | Economics**

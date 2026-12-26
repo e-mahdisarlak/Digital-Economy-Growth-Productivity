@@ -15,8 +15,6 @@ This project presents key concepts, theoretical foundations, and empirical persp
 
 ## Technologies
 - HTML5
-- CSS3
-- JavaScript
 
 ## Live Presentation
 https://e-mahdisarlak.github.io/Digital-Economy-Growth-Productivity/
